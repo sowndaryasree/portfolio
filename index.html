@@ -1,252 +1,532 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sowndarya Sree | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
   <!-- ===== NAVBAR ===== -->
   <nav>
-    <div class="logo"></div>
+    <a href="#" class="logo" aria-label="Sowndarya Sree">
+      <svg class="logo-mark" width="42" height="42" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Interlocking Serif S -->
+        <path d="M36.5 16.5C35.2 13.5 31.8 12 27.6 12C21.8 12 17.8 15.2 17.8 19.8C17.8 24.6 22.2 26.6 27.8 28.6C33.8 30.8 38.2 33.2 38.2 39.2C38.2 44.8 33.4 48.5 26.8 48.5C21.2 48.5 17.4 45.8 16.2 41.8" stroke="#e6dfd5" stroke-width="3.2" stroke-linecap="round"/>
+        <!-- Overlapping Editorial T -->
+        <path d="M23 19.5H47.5" stroke="#e6dfd5" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M35.2 19.5L27.5 51.5" stroke="#0b0d12" stroke-width="6.5" stroke-linecap="round"/>
+        <path d="M35.2 19.5L27.5 51.5" stroke="#e6dfd5" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M22.5 51.5H32.5" stroke="#e6dfd5" stroke-width="2.6" stroke-linecap="round"/>
+        <!-- Four-Point Star Accent -->
+        <path d="M41.5 26.5L42.6 29.4L45.5 30.5L42.6 31.6L41.5 34.5L40.4 31.6L37.5 30.5L40.4 29.4L41.5 26.5Z" fill="#e6dfd5"/>
+      </svg>
+    </a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
-      <li><a href="#internships">Internships</a></li>
-      <li><a href="#certs">Certifications</a></li>
-      <li><a href="#events">Events</a></li>
+      <li><a href="#internships">Experience</a></li>
+      <li><a href="#certs">Credentials</a></li>
+      <li><a href="#events">Achievements</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
+  <!-- ===== HERO ===== -->
+  <header class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="eyebrow">3rd Year B.E. CSE (AI &amp; ML)</span>
+        <h1>Sowndarya Sree <span>T</span></h1>
+        <p class="hero-bio">
+          Engineering student focused on <strong>Java programming</strong>,
+          <strong>Data Structures &amp; Algorithms</strong>, and <strong>Data Analytics</strong>—turning
+          structured data and clean code into practical software solutions.
+        </p>
+        <p class="college">
+          <i data-lucide="graduation-cap"></i>
+          Dr. Mahalingam College of Engineering and Technology, Pollachi
+        </p>
 
- <!-- ===== HERO ===== -->
-<section class="hero">
-  <h1>Hi, I'm <span>Sowndarya Sree</span> 👋</h1>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary">
+            Explore Projects <i data-lucide="arrow-down-right"></i>
+          </a>
+          <a href="resume.pdf" class="btn secondary" download>
+            <i data-lucide="download"></i> Download Resume
+          </a>
+        </div>
+      </div>
 
-  <p>
-    AIML engineering student passionate about technology, Python, and learning AI/ML concepts through projects and practical experience.
-  </p>
+      <div class="hero-photo-wrap">
+        <div class="photo-frame">
+          <img src="images/hero.jpg" alt="Sowndarya Sree" />
+        </div>
+      </div>
+    </div>
 
-  <p class="college">
-    🎓 B.E CSE (AI & ML) @ Dr. Mahalingam College of Engineering and Technology, Coimbatore.
-  </p>
-
-  <div class="hero-buttons">
-    <a href="#projects" class="btn">View Projects</a>
-    <a href="resume.pdf" class="btn secondary" download>Download Resume</a>
-  </div>
-</section>
+    <!-- ===== HIGHLIGHTS STRIP ===== -->
+    <div class="stats-bar">
+      <div class="stat-item">
+        <span class="stat-num">9.2</span>
+        <span class="stat-label">Academic CGPA</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">1st Prize</span>
+        <span class="stat-label">KCT Ideathon Winner</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">Java &amp; Data</span>
+        <span class="stat-label">Core Focus Areas</span>
+      </div>
+    </div>
+  </header>
 
   <!-- ===== ABOUT ===== -->
-<section id="about" class="section">
-  <h2>About Me</h2>
-  <p>
-    I’m an AIML engineering student interested in Python, AI/ML, and building practical projects. I enjoy learning new technologies and improving my problem-solving skills.
-    <br><br>
-    🏆 First Prize winner at Ideathon conducted by Kumaraguru College of Technology (KCT).
-  </p>
+  <section id="about" class="section">
+    <div class="about-grid">
+      <div class="about-photo-wrap">
+        <img src="images/about.jpg" alt="Sowndarya Sree" />
+      </div>
 
-  <p class="goal">
-    🎯 Career Goal: To become a skilled AI/ML engineer and build solutions that create real-world impact.
-  </p>
-</section>
+      <div class="about-content">
+        <span class="section-tag">About Me</span>
+        <h2>Analytical mindset, grounded in clean engineering.</h2>
+        <p>
+          I’m a third-year Computer Science (AI &amp; ML) undergraduate at Dr. Mahalingam College
+          of Engineering and Technology with a <strong>9.2 CGPA</strong>. My core strengths lie in
+          writing readable, logic-driven <strong>Java</strong> code, solving algorithmic challenges,
+          and uncovering actionable insights from raw datasets using SQL, Excel, and Tableau.
+        </p>
+        <p>
+          Whether building interactive analytics tools or full-stack web platforms, I value clarity,
+          structured problem-solving, and measurable real-world utility.
+        </p>
+        <div class="about-badges">
+          <span><i data-lucide="award"></i> KCT Ideathon First Prize</span>
+          <span><i data-lucide="languages"></i> English • Tamil • German (Basic)</span>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ===== SKILLS ===== -->
   <section id="skills" class="section bg">
-    <h2>Skills</h2>
-    <div class="skills">
-      <span>Python</span>
-      <span>Machine Learning</span>
-      <span>OpenCV</span>
-      <span>HTML</span>
-      <span>CSS</span>
-      <span>Data Analysis</span>
-      <span>Data Entry</span>
-      <span>JavaScript</span>
-      <span>Java</span>
-      <span>MERN Stack</span>
-      <span>Git & GitHub</span>
-      <span>MySQL</span>
+    <div class="section-head">
+      <span class="section-tag">Capabilities</span>
+      <h2>Technical Stack</h2>
+    </div>
+
+    <div class="skills-categories">
+      <div class="skill-group">
+        <h3><i data-lucide="code-2"></i> Programming &amp; Databases</h3>
+        <div class="skills">
+          <span>Java</span>
+          <span>Data Structures &amp; OOP</span>
+          <span>MySQL</span>
+          <span>Python (Basic)</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3><i data-lucide="bar-chart-3"></i> Data &amp; Analytics</h3>
+        <div class="skills">
+          <span>Data Analytics</span>
+          <span>Tableau</span>
+          <span>Microsoft Excel</span>
+          <span>Machine Learning Fundamentals</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3><i data-lucide="layout"></i> Web &amp; Developer Tools</h3>
+        <div class="skills">
+          <span>HTML5 &amp; CSS3</span>
+          <span>JavaScript</span>
+          <span>Git &amp; GitHub</span>
+          <span>REST APIs</span>
+        </div>
+      </div>
     </div>
   </section>
 
-<!-- ===== PROJECTS ===== -->
-<section id="projects" class="section">
-  <h2>Projects</h2>
-  <div class="projects">
-    <div class="card">
-      <h3>AI PrepArena 🎯🤖</h3>
-      <p>AI-powered placement preparation platform for aptitude, learning and mock interviews.</p>
-      <a href="https://github.com/sowndaryasree/AI-PrepArena" target="_blank">GitHub →</a>
-      <a href="https://ai-preparena.streamlit.app/" target="_blank">Live Demo →</a>
-    </div>
-    
-    <div class="card">
-      <h3>SST Transportation 🚚</h3>
-      <p>Transportation business website designed to showcase services and company information.</p>
-      <a href="https://sowndaryasree.github.io/sst-transportation/" target="_blank">Live Website →</a>
-    </div>
-    <div class="card">
-      <h3>Fake Internship Scam Detector 🔍</h3>
-      <p>Machine learning model to detect fraudulent internship offers and scam messages.</p>
-      <a href="https://github.com/sowndaryasree/FakeInternshipScamDetector" target="_blank">GitHub →</a>
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="section-head">
+      <span class="section-tag">Selected Work</span>
+      <h2>Featured Projects</h2>
     </div>
 
-    <div class="card">
-      <h3>Deepfake Detection AI using CNN 🤖</h3>
-      <p>Machine Learning model for detecting deepfake photos using Convolutional Neural Networks.</p>
-      <a href="https://github.com/sowndaryasree/deepfake-detection-cnn" target="_blank">GitHub →</a>
+    <div class="projects">
+      <div class="card">
+        <div class="card-top">
+          <i data-lucide="git-branch" class="card-icon"></i>
+          <span class="tag">Analytics &amp; API</span>
+        </div>
+        <h3>GitHub Profile Analyzer</h3>
+        <p>Fetches and visualizes GitHub user metrics, repository statistics, and language distributions into clean summaries.</p>
+        <div class="tech-row">
+          <span>JavaScript</span><span>REST API</span><span>HTML/CSS</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/sowndaryasree/Githubprofileanalyzer" target="_blank">
+            Source Code <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <i data-lucide="trending-up" class="card-icon"></i>
+          <span class="tag">Data Modeling</span>
+        </div>
+        <h3>Share Market LSTM &amp; Fraud Prediction</h3>
+        <p>Analytical pipeline built to evaluate historical stock movements and detect anomalous patterns in financial datasets.</p>
+        <div class="tech-row">
+          <span>Data Analysis</span><span>Time-Series</span><span>Modeling</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/sowndaryasree/Share-Market-LSTM-Fraud-Prediction" target="_blank">
+            Source Code <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <i data-lucide="truck" class="card-icon"></i>
+          <span class="tag">Full-Stack &amp; SQL</span>
+        </div>
+        <h3>FleetFlow Logistics Platform</h3>
+        <p>Workflow and fleet tracking platform engineered to monitor schedules, operations, and logistics performance metrics.</p>
+        <div class="tech-row">
+          <span>Web Stack</span><span>MySQL</span><span>Analytics</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/sowndaryasree/FleetFlow" target="_blank">
+            Source Code <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <i data-lucide="sparkles" class="card-icon"></i>
+          <span class="tag">AI Platform</span>
+        </div>
+        <h3>AI PrepArena</h3>
+        <p>Placement preparation platform featuring authentication, aptitude practice modules, quizzes, mock interviews, and leaderboards.</p>
+        <div class="tech-row">
+          <span>Streamlit</span><span>Supabase</span><span>Ollama</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/sowndaryasree/AI-PrepArena" target="_blank">
+            Source Code <i data-lucide="arrow-up-right"></i>
+          </a>
+          <a href="https://ai-preparena.streamlit.app/" target="_blank">
+            Live Demo <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <i data-lucide="heart-pulse" class="card-icon"></i>
+          <span class="tag">Backend &amp; DB</span>
+        </div>
+        <h3>Hospital System Chatbot</h3>
+        <p>Database-backed hospital management assistant for querying patient records, appointments, and department workflows.</p>
+        <div class="tech-row">
+          <span>Node.js</span><span>MySQL</span><span>REST</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/sowndaryasree/HospitalSystemChatbot" target="_blank">
+            Source Code <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <i data-lucide="shield-check" class="card-icon"></i>
+          <span class="tag">Classification</span>
+        </div>
+        <h3>Fake Internship Scam Detector</h3>
+        <p>Text-classification pipeline designed to flag fraudulent internship offers and deceptive recruitment messages.</p>
+        <div class="tech-row">
+          <span>Data Cleaning</span><span>NLP</span><span>Classification</span>
+        </div>
+        <div class="card-links">
+          <a href="https://github.com/sowndaryasree/FakeInternshipScamDetector" target="_blank">
+            Source Code <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INTERNSHIPS ===== -->
+  <section id="internships" class="section bg">
+    <div class="section-head">
+      <span class="section-tag">Experience</span>
+      <h2>Internships</h2>
     </div>
 
-    <div class="card">
-      <h3>Air Canvas 🎨</h3>
-      <p>Gesture-based virtual drawing application built using OpenCV and MediaPipe.</p>
-      <a href="https://github.com/sowndaryasree/AirCanvas" target="_blank">GitHub →</a>
+    <div class="exp-grid">
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <h3>Machine Learning &amp; Data Intern</h3>
+            <p class="company">Qube Space LLP</p>
+          </div>
+          <span class="date-pill">Jun 2026 • 2 Weeks</span>
+        </div>
+        <p class="exp-desc">
+          Performed structured data cleaning, preprocessing, and exploratory data analysis to prepare high-quality features for predictive modeling.
+        </p>
+        <a href="certs/INTERNSHIP CERTIFICATE QUBESPACE.pdf" target="_blank" class="doc-link">
+          View Certificate <i data-lucide="external-link"></i>
+        </a>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div>
+            <h3>Full Stack Development Intern</h3>
+            <p class="company">Upskill Campus</p>
+          </div>
+          <span class="date-pill">Oct – Nov 2025</span>
+        </div>
+        <p class="exp-desc">
+          Built responsive front-end interfaces and structured database-driven web modules using modern development workflows.
+        </p>
+        <a href="certs/INTERNSHIP CERTIFICATE UPSKILL.pdf" target="_blank" class="doc-link">
+          View Certificate <i data-lucide="external-link"></i>
+        </a>
+      </div>
     </div>
-
-    <div class="card">
-      <h3>Transport Management System 🚚</h3>
-      <p>Full-stack transport management platform with booking, tracking and admin dashboard.</p>
-      <a href="https://github.com/sowndaryasree/transport-system" target="_blank">GitHub →</a>
-    </div>
-
-    <div class="card">
-      <h3>Food Delivery Application 🍔</h3>
-      <p>MERN stack food ordering platform with authentication, cart system and order management.</p>
-      <a href="https://github.com/sowndaryasree/FoodApplication" target="_blank">GitHub →</a>
-    </div>
-
-    <div class="card">
-      <h3>FleetFlow Logistics Platform 🚛</h3>
-      <p>Logistics management system designed to optimize fleet tracking and transportation workflow.</p>
-      <a href="https://github.com/sowndaryasree/FleetFlow" target="_blank">GitHub →</a>
-    </div>
-
-    <div class="card">
-      <h3>Skin Cancer Prediction 🧬</h3>
-      <p>Machine Learning model that predicts potential skin cancer using image-based analysis.</p>
-      <a href="https://github.com/sowndaryasree/Skincancerprediction" target="_blank">GitHub →</a>
-    </div>
-
-    <div class="card">
-      <h3>Hospital System Chatbot 🏥</h3>
-      <p>Chat-based hospital management assistant built using Node.js and MySQL.</p>
-      <a href="https://github.com/sowndaryasree/HospitalSystemChatbot" target="_blank">GitHub →</a>
-    </div>
-
-    <div class="card">
-      <h3>Simple AI Chatbot 🤖</h3>
-      <p>Basic conversational chatbot built using Python for answering predefined queries.</p>
-      <a href="https://github.com/sowndaryasree/simplechatbot" target="_blank">GitHub →</a>
-    </div>
-
-    <div class="card">
-      <h3>Smart Drainage Monitoring System 🌧️</h3>
-      <p>IoT and software-based system designed to monitor drainage blockages and prevent flooding.</p>
-      <a href="https://github.com/sowndaryasree/drainageproblem" target="_blank">GitHub →</a>
-    </div>
-
-  </div>
-</section>
-
-<!-- ===== INTERNSHIPS ===== -->
-<section id="internships" class="section">
-  <h2>Internships</h2>
-
-  <div class="cert-grid">
-
-
-    <div class="cert-card">
-      <h3>Machine Learning Intern 🤖</h3>
-      <p><b>Company:</b> Qube Space LLP</p>
-      <p><b>Duration:</b> 01 June 2026 – 12 June 2026 (2 Weeks)</p>
-      <p>
-        Learned machine learning fundamentals, worked with datasets,
-        data preprocessing, and predictive model development.
-      </p>
-      <a href="certs/INTERNSHIP CERTIFICATE QUBESPACE.pdf" target="_blank">View Certificate →</a>
-    </div>
-    <div class="cert-card">
-      <h3>Full Stack Development Intern 💻</h3>
-      <p><b>Company:</b> Upskill Campus</p>
-      <p><b>Duration:</b> Oct 2025 – Nov 2025</p>
-      <p>Worked on full-stack web development concepts and built practical applications using modern development tools.</p>
-      <a href="certs/INTERNSHIP CERTIFICATE UPSKILL.pdf" target="_blank">View Certificate →</a>
-    </div>
-  </div>
-</section>
-
+  </section>
 
   <!-- ===== CERTIFICATIONS ===== -->
-<section id="certs" class="section bg">
-  <h2>Certifications</h2>
+  <section id="certs" class="section">
+    <div class="section-head">
+      <span class="section-tag">Verified Learning</span>
+      <h2>Certifications</h2>
+    </div>
 
-  <div class="cert-grid">
-    <a href="certs/COURSERA Supervised Learning.pdf" target="_blank" class="cert-card">📜 DeepLearning.AI – Supervised Machine Learning</a>
-    <a href="certs/COURSERA Introduction to Ai.pdf" target="_blank" class="cert-card">🤖 IBM – Introduction to AI</a>
-    <a href="certs/MICROSOFT SIMPILEARN Prompt.pdf" target="_blank" class="cert-card">🪟 Microsoft – Prompt Engineering</a>
-    <a href="certs/HP AI for Beginners.pdf" target="_blank" class="cert-card">🧠 HP – AI for Beginners</a>
-    <a href="certs/FORAGE Data Labelling.pdf" target="_blank" class="cert-card">📊 Forage – Data Labeling</a>
-    <a href="certs/COURSERA Prompt.pdf" target="_blank" class="cert-card">📘 Google – Start writing Prompts like a pro</a>
-    <a href="certs/FORAGE Solutions Architecture.pdf" target="_blank" class="cert-card">☁️ AWS – Solutions Architecture</a>
-    <a href="certs/NPTEL Business Ethics.pdf" target="_blank" class="cert-card">🚀 NPTEL – Business Ethics </a>
-    <a href="certs/NPTEL Digital Accessibility.pdf" target="_blank" class="cert-card">🚀 NPTEL – Digital Accessibility</a>
-    <a href="certs/FORAGE Data Visualization.pdf" target="_blank" class="cert-card">📊 Forage – Data Visualization </a>
-    <a href="certs/FORAGE Ai in action.pdf" target="_blank" class="cert-card">🤖 Forage – AI in Action Job Simulation</a>
-    <a href="certs/INFOSYS Data Science.pdf" target="_blank" class="cert-card">📘 Infosys Springboard – Data Science</a>
-    <a href="certs/INFOSYS Business Intelligence.pdf" target="_blank" class="cert-card">📊 Infosys Springboard – Introduction to Business Intelligence</a>
-    <a href="certs/INFOSYS Prompt Engineering.pdf" target="_blank" class="cert-card">🤖 Infosys Springboard – Prompt Engineering</a>
-  </div>
-</section>
+    <div class="cert-grid">
+      <a href="certs/FORAGE Data Visualization.pdf" target="_blank" class="cert-card">
+        <i data-lucide="bar-chart-2"></i>
+        <div>
+          <h4>Data Visualisation: Business Insights</h4>
+          <span>Tata (Forage)</span>
+        </div>
+      </a>
 
-<!-- ===== EVENT PARTICIPATION ===== -->
-<section id="events" class="section">
-  <h2>Event Participation</h2>
+      <a href="certs/DELLOITE Data Analytics.pdf" target="_blank" class="cert-card">
+        <i data-lucide="pie-chart"></i>
+        <div>
+          <h4>Data Analytics Job Simulation</h4>
+          <span>Deloitte Australia (Forage)</span>
+        </div>
+      </a>
 
-  <div class="cert-grid">
+      <a href="certs/INFOSYS Business Intelligence.pdf" target="_blank" class="cert-card">
+        <i data-lucide="database"></i>
+        <div>
+          <h4>Introduction to Business Intelligence</h4>
+          <span>Infosys Springboard</span>
+        </div>
+      </a>
 
-    <a href="events/IDEATHON - KCT (07.10.2025).pdf" target="_blank" class="cert-card">
-      🏆 Ideathon – KCT {First Prize} (07.10.2025)
-    </a>
+      <a href="certs/INFOSYS Data Science.pdf" target="_blank" class="cert-card">
+        <i data-lucide="line-chart"></i>
+        <div>
+          <h4>Data Science Foundations</h4>
+          <span>Infosys Springboard</span>
+        </div>
+      </a>
 
-    <a href="events/PAPER PRESENTATION - KEC (23.10.2024).pdf" target="_blank" class="cert-card">
-      🎤 Paper Presentation – KEC (23.10.2024)
-    </a>
+      <a href="certs/FORAGE Solutions Architecture.pdf" target="_blank" class="cert-card">
+        <i data-lucide="cloud"></i>
+        <div>
+          <h4>Solutions Architecture Simulation</h4>
+          <span>AWS (Forage)</span>
+        </div>
+      </a>
 
-    <a href="events/WORKSHOP - KPR (21.02.2025 to 22.02.2025).pdf" target="_blank" class="cert-card">
-      🧠 Workshop – KPR (21.02.2025 – 22.02.2025)
-    </a>
+      <a href="certs/FORAGE Ai in action.pdf" target="_blank" class="cert-card">
+        <i data-lucide="sparkles"></i>
+        <div>
+          <h4>AI in Action Job Simulation</h4>
+          <span>Forage</span>
+        </div>
+      </a>
 
-    <a href="events/PAPER PRESENTATION - PSG (14.03.2025 to 16.03.2025).pdf" target="_blank" class="cert-card">
-      📄 Paper Presentation – PSG Kriya (14.03.2025 – 16.03.2025)
-    </a>
+      <a href="certs/COURSERA Supervised Learning.pdf" target="_blank" class="cert-card">
+        <i data-lucide="cpu"></i>
+        <div>
+          <h4>Supervised Machine Learning</h4>
+          <span>DeepLearning.AI &amp; Stanford</span>
+        </div>
+      </a>
 
-    <a href="events/APPATHON - Sri Eshwar (05.02.2026).pdf" target="_blank" class="cert-card">
-      💡 Appathon – Sri Eshwar Thiran (05.02.2026)
-    </a>
+      <a href="certs/COURSERA Introduction to Ai.pdf" target="_blank" class="cert-card">
+        <i data-lucide="bot"></i>
+        <div>
+          <h4>Introduction to Artificial Intelligence</h4>
+          <span>IBM (Coursera)</span>
+        </div>
+      </a>
 
-    <a href="events/HACKATHON - CIT (06.03.2026).pdf" target="_blank" class="cert-card">
-      🚀 Web Agent Hackathon – CIT Intellina (06.03.2026)
-    </a>
+      <a href="certs/727624bam052 DeepLearning.pdf" target="_blank" class="cert-card">
+        <i data-lucide="layers"></i>
+        <div>
+          <h4>Deep Learning Onramp</h4>
+          <span>MathWorks</span>
+        </div>
+      </a>
 
-  </div>
-</section>
+      <a href="certs/MICROSOFT SIMPILEARN Prompt.pdf" target="_blank" class="cert-card">
+        <i data-lucide="wand-2"></i>
+        <div>
+          <h4>Prompt Engineering &amp; Generative AI</h4>
+          <span>Microsoft &amp; Simplilearn</span>
+        </div>
+      </a>
+
+      <a href="certs/NPTEL Digital Accessibility.pdf" target="_blank" class="cert-card">
+        <i data-lucide="globe"></i>
+        <div>
+          <h4>Digital Accessibility</h4>
+          <span>NPTEL • 12-Week Course</span>
+        </div>
+      </a>
+
+      <a href="certs/NPTEL Devloping Soft Skills and Personality.pdf" target="_blank" class="cert-card">
+        <i data-lucide="users"></i>
+        <div>
+          <h4>Developing Soft Skills &amp; Personality</h4>
+          <span>NPTEL • 8-Week Course</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===== EVENT PARTICIPATION & ACHIEVEMENTS ===== -->
+  <section id="events" class="section bg">
+    <div class="section-head">
+      <span class="section-tag">Competitions &amp; Participation</span>
+      <h2>Achievements &amp; Events</h2>
+    </div>
+
+    <div class="cert-grid">
+      <a href="events/IDEATHON - KCT (07.10.2025).pdf" target="_blank" class="cert-card highlight">
+        <i data-lucide="trophy"></i>
+        <div>
+          <h4>First Prize – Ideathon</h4>
+          <span>Kumaraguru College of Technology • Oct 2025</span>
+        </div>
+      </a>
+
+      <a href="events/HACKATHON - CIT (06.03.2026).pdf" target="_blank" class="cert-card">
+        <i data-lucide="terminal"></i>
+        <div>
+          <h4>Web Agent Hackathon</h4>
+          <span>CIT Intellina 2K26 • Mar 2026</span>
+        </div>
+      </a>
+
+      <a href="events/APPATHON - Sri Eshwar (05.02.2026).pdf" target="_blank" class="cert-card">
+        <i data-lucide="lightbulb"></i>
+        <div>
+          <h4>Appathon</h4>
+          <span>Sri Eshwar Thiran • Feb 2026</span>
+        </div>
+      </a>
+
+      <a href="events/PAPER PRESENTATION - PSG (14.03.2025 to 16.03.2025).pdf" target="_blank" class="cert-card">
+        <i data-lucide="file-text"></i>
+        <div>
+          <h4>Technical Paper Presentation</h4>
+          <span>PSG Tech Kriya • Mar 2025</span>
+        </div>
+      </a>
+
+      <a href="events/WORKSHOP - KPR (21.02.2025 to 22.02.2025).pdf" target="_blank" class="cert-card">
+        <i data-lucide="cpu"></i>
+        <div>
+          <h4>Technical Hands-On Workshop</h4>
+          <span>KPR Institute of Engineering • Feb 2025</span>
+        </div>
+      </a>
+
+      <a href="events/PAPER PRESENTATION - KEC (23.10.2024).pdf" target="_blank" class="cert-card">
+        <i data-lucide="mic"></i>
+        <div>
+          <h4>Technical Paper Presentation</h4>
+          <span>Kongu Engineering College (KEC) • Oct 2024</span>
+        </div>
+      </a>
+    </div>
+  </section>
 
   <!-- ===== CONTACT ===== -->
-  <section id="contact" class="section">
-    <h2>Contact</h2>
-    <p>📧 sowndaryasree2007@gmail.com</p>
-    <p>📱 +91-9944611332</p> 
-    <p>🐙 <a href="https://github.com/sowndaryasree" target="_blank">github.com/sowndaryasree</a></p>
-    <p>💼 <a href="https://linkedin.com/in/sowndaryasree" target="_blank">linkedin.com/in/sowndaryasree</a></p>
+  <section id="contact" class="section contact-section">
+    <span class="section-tag">Get In Touch</span>
+    <h2>Let’s Connect</h2>
+    <p class="contact-sub">Open to software development and data analytics internships or collaborative projects.</p>
+
+    <div class="contact-links">
+      <a href="mailto:sowndaryasree2007@gmail.com" class="contact-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        sowndaryasree2007@gmail.com
+      </a>
+
+      <a href="tel:+919944611332" class="contact-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        +91 99446 11332
+      </a>
+
+      <a href="https://linkedin.com/in/sowndaryasree" target="_blank" class="contact-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/>
+        </svg>
+        linkedin.com/in/sowndaryasree
+      </a>
+
+      <a href="https://github.com/sowndaryasree" target="_blank" class="contact-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/>
+        </svg>
+        github.com/sowndaryasree
+      </a>
+
+      <a href="https://leetcode.com/u/sowndaryasree/" target="_blank" class="contact-pill">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/>
+        </svg>
+        leetcode.com/u/sowndaryasree
+      </a>
+    </div>
   </section>
 
   <footer>
-    <p>© 2025 Sowndarya Sree • Built with ❤️</p>
+    <p>© 2026 Sowndarya Sree T • Crafted with clarity</p>
   </footer>
 
+  <script>
+    lucide.createIcons();
+  </script>
 </body>
 </html>
